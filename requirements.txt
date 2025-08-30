@@ -1,0 +1,7 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+numpy
+librosa==0.10.1
+soundfile
+scikit-learn==1.4.2
+joblib          # if you ever switch to .joblib
